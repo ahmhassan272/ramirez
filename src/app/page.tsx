@@ -3,6 +3,7 @@
 import Hero from '@/components/Hero/Hero';
 import InteractiveGallery from '@/components/InteractiveGallery/InteractiveGallery';
 import AboutUs from '@/components/AboutUs/AboutUs';
+import Awards from '@/components/Awards/Awards';
 import Menu from '@/components/Menu/Menu';
 import BookingForm from '@/components/BookingForm/BookingForm';
 import Footer from '@/components/Footer/Footer';
@@ -39,6 +40,7 @@ export default function Home() {
       <main>
         <Hero />
         <AboutUs />
+        <Awards />
         <Menu />
         <InteractiveGallery />
         <BookingForm />

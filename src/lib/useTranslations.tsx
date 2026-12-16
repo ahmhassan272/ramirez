@@ -44,6 +44,12 @@ interface Translations {
     viewMenu: string;
     bookTable: string;
   };
+  awards?: {
+    heading: string;
+    title: string;
+    description: string;
+    cta: string;
+  };
 }
 
 interface I18nContextType {

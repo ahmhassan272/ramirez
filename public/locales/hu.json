@@ -726,5 +726,11 @@
   },
   "partners": {
     "title": "Partnereink"
+  },
+  "awards": {
+    "heading": "Díjaink és Elismeréseink",
+    "title": "Arany Vállalkozás Díj 2026",
+    "description": "Büszkék vagyunk rá, hogy a Ramirez Prémium Siófok elnyerte a 2026-os Arany Vállalkozás díjat.",
+    "cta": "Hivatalos tanúsítvány megtekintése"
   }
 }

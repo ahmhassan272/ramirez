@@ -726,5 +726,11 @@
   },
   "partners": {
     "title": "Our Partners"
+  },
+  "awards": {
+    "heading": "Awards & Recognition",
+    "title": "Golden Enterprise Award 2026",
+    "description": "We are proud that Ramirez Prémium Siófok has been honored with the 2026 Golden Enterprise Award.",
+    "cta": "View official certificate"
   }
 }
