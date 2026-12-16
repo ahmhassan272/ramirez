@@ -40,12 +40,12 @@ export default function Home() {
       <main>
         <Hero />
         <AboutUs />
-        <Awards />
         <Menu />
         <InteractiveGallery />
         <BookingForm />
       </main>
       <Sponsors />
+      <Awards />
       <Footer />
     </>
   );
